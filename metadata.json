@@ -1,0 +1,6 @@
+{
+  "name": "KisanMandi AI",
+  "description": "Offline-first fair harvest pricing, net-profit calculator, and hybrid AI negotiation and storage advisor for smallholder farmers in Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
